@@ -1,0 +1,21 @@
+
+==== window frozen for 6+ seconds at Mon Dec 21 19:11:46 2026 ====
+Current thread 0x00006e48 [freeze-watch] (most recent call first):
+  File "C:\Users\Dell\Desktop\Calmora\main.py", line 180 in watch
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1024 in run
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00003788 [Thread-1 (serve_forever)] (most recent call first):
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\selectors.py", line 305 in _select
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\selectors.py", line 314 in select
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\socketserver.py", line 235 in serve_forever
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1024 in run
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00003558 (most recent call first):
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\tkinter\__init__.py", line 1625 in mainloop
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\site-packages\customtkinter\windows\ctk_tk.py", line 170 in mainloop
+  File "C:\Users\Dell\Desktop\Calmora\main.py", line 136 in main
+  File "C:\Users\Dell\Desktop\Calmora\main.py", line 192 in <module>
