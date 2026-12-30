@@ -1,0 +1,2 @@
+Flag images rendered from https://github.com/hampusborgos/country-flags (SVG sources).
+National flags are not protected by copyright (public domain).
