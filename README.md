@@ -1,5 +1,7 @@
 # Calmora
 
+> **About this repository:** This is a recently uploaded version of a project I developed earlier. It was built in November and December 2026. The commit history here may not show every stage of the work.
+
 A mental health and well-being desktop app built with **Python, CustomTkinter and SQLite**.
 It runs on Windows and macOS. The look follows the Figma design: dark-green sidebar,
 cream background, pastel cards and serif headings.
@@ -44,6 +46,9 @@ and the Landbot settings, which helps when something isn't working.
 |---|---|---|
 | User | demo@calmora.app | Calmora#Demo1 |
 | Professional (Dr Amara Okafor) | amara@calmora.app | Calmora#Pro1 |
+| Professional (Daniel Hughes) | daniel@calmora.app | Calmora#Pro1 |
+| Professional (Dr Priya Raman) | priya@calmora.app | Calmora#Pro1 |
+| Professional (Sofia Martinez) | sofia@calmora.app | Calmora#Pro1 |
 | Admin | admin@calmora.app | Calmora#Admin1 |
 
 New user accounts can be made from the **Sign Up** screen. Professional and admin accounts
@@ -73,8 +78,8 @@ Everything the app saves is in the **`data`** folder:
 | `data/error.log` | Details of any unexpected error (only appears after one) |
 | `data/freeze.log` | Where the code was stuck if the window ever stops responding (only appears then) |
 
-- The included `calmora.db` has the three accounts above, one counsellor, and the articles,
-  resources, survey questions and emergency contacts.
+- The included `calmora.db` has the six accounts above (one user, four counsellors and one
+  admin), and the articles, resources, survey questions and emergency contacts.
 - **Look inside:** close the app and open `data/calmora.db` with *DB Browser for SQLite*.
 - **Start fresh:** close the app and delete `data/calmora.db`. A new one is made on the next
   start, with the original sample accounts and counsellors.
