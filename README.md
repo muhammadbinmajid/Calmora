@@ -185,7 +185,7 @@ calmora/
 2. **Counsellor profile** is a sample: replace it with real details (Admin → **Edit profile**).
 3. **Articles and resource links:** confirm they are the pages you want (Admin → **Content**).
 4. **TheraBot's safety phrases** (`calmora/core/safety.py`) should be reviewed by a qualified professional.
-5. **Accounts:** change or remove the three accounts above.
+5. **Accounts:** change or remove the six accounts above.
 
 ## Not built yet (optional)
 
